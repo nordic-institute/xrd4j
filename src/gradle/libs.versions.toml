@@ -2,7 +2,7 @@
 
 [versions]
 jakarta-servlet-servlet-api = "6.1.0"
-org-apache-httpcomponents-httpclient = "5.6.4"
+org-apache-httpcomponents-httpclient = "5.6.5"
 org-json-json = "20260814"
 slf4j = "2.0.20"
 log4j = "2.26.1"
@@ -33,11 +33,11 @@ org-assertj-assertjCore = { module = "org.assertj:assertj-core", version.ref = "
 org-xmlunit-xmlunitAssertj3 = { module = "org.xmlunit:xmlunit-assertj3", version.ref = "xmlunit" }
 org-xmlunit-xmlunitPlaceholders = { module = "org.xmlunit:xmlunit-placeholders", version.ref = "xmlunit" }
 org-wiremock-wiremock = { module = "org.wiremock:wiremock", version = "3.13.2" }
-org-mockito-mockitoCore = { module = "org.mockito:mockito-core", version = "5.24.0" }
+org-mockito-mockitoCore = { module = "org.mockito:mockito-core", version = "5.25.0" }
 
 licenseGradlePlugin = { module = "gradle.plugin.com.hierynomus.gradle.plugins:license-gradle-plugin", version.ref = "com-github-hierynomus-license" }
 dependencyCheckGradlePlugin = { module = "org.owasp:dependency-check-gradle", version.ref = "org-owasp-dependencycheck" }
-javadocAggregateGradlePlugin = { module = "io.freefair.gradle:maven-plugin", version = "9.8.0" }
+javadocAggregateGradlePlugin = { module = "io.freefair.gradle:maven-plugin", version = "9.8.3" }
 sonarqubeGradlePlugin = { module = "org.sonarsource.scanner.gradle:sonarqube-gradle-plugin", version="7.5.0.8588" }
 
 [plugins]
